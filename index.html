@@ -14,7 +14,9 @@
     <ul>
         <li>Accueil</li>
         <li>Services</li>
-        <li>Formulaire</li>
+        <li> 
+            <a href="#form">Formulaire</a>
+        </li>
     </ul>
    </nav>
    <header>
@@ -84,10 +86,55 @@
             <video src="video_route.mp4" height="200" autoplay muted loop></video>
         </div>
     </section>
-    <section></section>
+    <section id="form">
+        <h2>Les formulaires</h2>
+        <form action="">
+            <!-- for et id permettent de lier le label à l'input -->
+            <label for="Name">Nom</label>
+            <input type="text" id="Name" placeholder="Inscrire votre nom">
+            <br>
+            <label for="age">Entrer votre age</label>
+            <input type="number" id="age" value="18">
+            <br>
+            <label for="Gender">Gendre</label>
+                <select id="Gender">   
+                    <option value="homme">homme</option>
+                    <option selected="selected" value="Femme">femme</option>
+                    <option value="Autre">autre</option>
+                </select>
+                <!-- input de type radio -->
+                 <div>
+                    <input type="radio" name="type" id="humain" checked>
+                    <label for="humain">humain</label>
+                    <br>
+                    <input type="radio" name="type" id="animal">
+                    <label for="animal">animal</label>
+                    <br>
+                    <input type="radio" name="type" id="vegetal">
+                    <label for="vegetal">vegetal</label>
+                 </div>
+                 <textarea 
+                 placeholder="Votre message ..."  
+                 cols="30" 
+                 rows="5">
+                </textarea>
+                <br>
+                <!-- input checkbox: case `cocher -->
+                 <input type="checkbox" name="" id="cgv">
+                 <label for="cgv">Accepter les conditions generales</label> 
+                 <br> 
+                 <!-- input de type submit permet de valider -->
+                 <input type="submit" value="Valider">        
+        </form>
+        <button>Ceci est un bouton</button>
+    </section>
    </main>
-   <footer></footer>
+   <footer>
+    <!-- mail et envoie de fichier -->
+     <a href="mailto: mame.gora@gmail.com">Contacter moi!</a>
+     <br>
+     <a href="./notice.txt" download="Notice">Telecharger la notice</a>
 
-
+   </footer>
 </body>
 </html>
